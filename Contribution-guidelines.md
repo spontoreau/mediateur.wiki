@@ -82,3 +82,20 @@ const handlerRegistry: Map<string, T> = new Map();
 // do
 const handlerRegistry: Map<string, TMessageHandler> = new Map();
 ```
+
+#### <a id="typescript-code-conventions"></a> Code conventions
+
+- To avoid scope issues, don't use the **function** keyword, use arrow function
+  instead.
+
+```typescript
+// don't
+function send(message: Message) {
+  // ...
+}
+
+// do
+const send = (message:Message) => {
+  // ...
+};
+```
