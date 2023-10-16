@@ -38,24 +38,16 @@ philosophy, design, conventions and rules.
 ```typescript
 type MessageHandler = {};
 ```
-
 - All TypeScript files need to be named with the **camelCase** convention (eg:
   **messageHandler.ts**).
-- Variables, functions and parameters must use the **camelCase** naming
+- Variables, functions and parameters must use the **camelCase** naming :
   convention 🐪
-
 ```typescript
-const MessageType = ["createUserMessage", "updateUserMessage"];
+const messageType = ["createUserMessage", "updateUserMessage"];
 ```
-
 - If you define a constant with a **symbol**, use the
-  **UPPER_SNAKE_CASE_CONVENTION** 🐍
-
+  **UPPER_SNAKE_CASE_CONVENTION** 🐍 :
 ```typescript
-// don't
-const scenarioKey = Symbol("parse");
-
-// do
 const SCENARIO_KEY = Symbol("parse");
 ```
 
