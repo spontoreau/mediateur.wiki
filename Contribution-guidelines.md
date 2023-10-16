@@ -40,8 +40,7 @@ type MessageHandler = {};
 ```
 - All TypeScript files need to be named with the **camelCase** convention (eg:
   **messageHandler.ts**).
-- Variables, functions and parameters must use the **camelCase** naming :
-  convention 🐪
+- Variables, functions and parameters must use the **camelCase** naming convention 🐪 :
 ```typescript
 const messageType = ["createUserMessage", "updateUserMessage"];
 ```
@@ -62,7 +61,6 @@ type MessageHandler = {
   // ...
 };
 ```
-
 - Don't prefix interfaces with the **I** character :
 ```typescript
 // don't
@@ -74,4 +72,12 @@ interface IMessageHandler {
 interface MessageHandler {
   // ...
 }
+```
+- Don't use the T character to define a generic, use a name with the T prefix to make the code easier to understand 
+```
+// don't
+const handlerRegistry: Map<T> = new Map();
+
+// do
+const handlerRegistry: Map<TMessageHandler> = new Map();
 ```
