@@ -73,7 +73,8 @@ interface MessageHandler {
   // ...
 }
 ```
-- Don't use the T character to define a generic, use a name with the T prefix to make the code easier to understand 
+- Don't use the T character to define a generic, use a name with the T prefix to make the code easier to understand : 
+ 
 ```typescript
 // don't
 const handlerRegistry: Map<string, T> = new Map();
