@@ -49,7 +49,7 @@ const messageType = ["createUserMessage", "updateUserMessage"];
 ```typescript
 const SCENARIO_KEY = Symbol("parse");
 ```
-- Don't suffix type alias with the **Type** word ;
+- Don't suffix type aliases with the **Type** word ;
 ```typescript
 // don't
 type MessageHandlerType = {
@@ -74,7 +74,6 @@ interface MessageHandler {
 }
 ```
 - Don't use the T character to define a generic, use a name with the T prefix to make the code easier to understand : 
- 
 ```typescript
 // don't
 const handlerRegistry: Map<string, T> = new Map();
@@ -86,7 +85,6 @@ const handlerRegistry: Map<string, TMessageHandler> = new Map();
 #### <a id="typescript-code-conventions"></a> Code conventions
 
 - To avoid scope issues, don't use the **function** keyword, use arrow function instead :
-
 ```typescript
 // don't
 function send(message: Message) {
