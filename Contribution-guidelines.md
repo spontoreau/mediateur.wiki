@@ -79,6 +79,5 @@ interface MessageHandler {
 const handlerRegistry: Map<string, T> = new Map();
 
 // do
-```
 const handlerRegistry: Map<string, TMessageHandler> = new Map();
 ```
