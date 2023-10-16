@@ -31,3 +31,58 @@ philosophy, design, conventions and rules.
 - Don't use default export.
 - All instructions need to be ended with semicolon (**;**).
 - Use trailing comma.
+
+### <a id="naming-conventions"></a> Naming convention
+
+- Type alias name must use the **PascalCase** naming convention : 
+```typescript
+type MessageHandler = {};
+```
+
+- All TypeScript files need to be named with the **camelCase** convention (eg:
+  **messageHandler.ts**).
+- Variables, functions and parameters must use the **camelCase** naming
+  convention 🐪
+
+```typescript
+const MessageType = ["createUserMessage", "updateUserMessage"];
+```
+
+- If you define a constant with a **symbol**, use the
+  **UPPER_SNAKE_CASE_CONVENTION** 🐍
+
+```typescript
+// don't
+const scenarioKey = Symbol("parse");
+
+// do
+const SCENARIO_KEY = Symbol("parse");
+```
+
+- Don't suffix type alias with the Type word
+
+```typescript
+// don't
+type FeatureNodeType = {
+  // ...
+};
+
+// do
+type FeatureNode = {
+  // ...
+};
+```
+
+- Don't suffix type alias with the Type word
+
+```typescript
+// don't
+type FeatureNodeType = {
+  // ...
+};
+
+// do
+type FeatureNode = {
+  // ...
+};
+```
