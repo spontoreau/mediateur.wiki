@@ -35,21 +35,29 @@ philosophy, design, conventions and rules.
 ### <a id="naming-conventions"></a> Naming convention
 
 - Type alias name must use the **PascalCase** naming convention : 
+
 ```typescript
 type MessageHandler = {};
 ```
+
 - All TypeScript files need to be named with the **camelCase** convention (eg:
   **messageHandler.ts**).
+
 - Variables, functions and parameters must use the **camelCase** naming convention 🐪 :
+
 ```typescript
 const messageType = ["createUserMessage", "updateUserMessage"];
 ```
+
 - If you define a constant with a **symbol**, use the
   **UPPER_SNAKE_CASE_CONVENTION** 🐍 :
+
 ```typescript
 const SCENARIO_KEY = Symbol("parse");
 ```
-- Don't suffix type aliases with the **Type** word ;
+
+- Don't suffix type aliases with the **Type** word :
+
 ```typescript
 // don't
 type MessageHandlerType = {
@@ -61,7 +69,9 @@ type MessageHandler = {
   // ...
 };
 ```
+
 - Don't prefix interfaces with the **I** character :
+
 ```typescript
 // don't
 interface IMessageHandler {
@@ -73,7 +83,9 @@ interface MessageHandler {
   // ...
 }
 ```
+
 - Don't use the T character to define a generic, use a name with the T prefix to make the code easier to understand : 
+
 ```typescript
 // don't
 const handlerRegistry: Map<string, T> = new Map();
@@ -85,6 +97,7 @@ const handlerRegistry: Map<string, TMessageHandler> = new Map();
 #### <a id="typescript-code-conventions"></a> Code conventions
 
 - To avoid scope issues, don't use the **function** keyword, use arrow function instead :
+
 ```typescript
 // don't
 function send(message: Message) {
@@ -96,7 +109,8 @@ const send = (message:Message) => {
   // ...
 };
 ```
-- Always use arrow function for callbacks.
+
+- Always use arrow function for callbacks :
 
 ```typescript
 // don't
@@ -112,7 +126,7 @@ const send = (message:Message) => {
 });
 ```
 
-- If you have a single instruction that returns sometings, use the short syntax.
+- If you have a single instruction that returns sometings, use the short syntax :
 
 ```typescript
 // don't
@@ -124,7 +138,7 @@ const send = (message:Message) => {
 [1, 2, 3, 4].map((nb: number) => nb * nb);
 ```
 
-- If function parameters can be infer, do not specify the type.
+- If function parameters can be infer, do not specify the type :
 
 ```typescript
 // don't
@@ -132,8 +146,9 @@ const send = (message:Message) => {
 
 // do (we can do better, see next rule)
 [1, 2, 3, 4].map((nb) => nb * nb);
+```
 
-- Always use const for immutability (never use let without a really good reason)
+- Always use const for immutability (never use let without a really good reason).
 - Try to not use the **any** type. If you don't know the real type, use **unknown** type instead.
 - Don't use enumerations. TypeScript will emulate this feature because it's not part of the ECMAScript specification. Instead you can use a type alias with some union (it will not generate anything during compilation).
-- Don't use **Function** as a type
+- Don't use **Function** as a type.
