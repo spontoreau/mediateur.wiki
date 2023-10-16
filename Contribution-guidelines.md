@@ -50,31 +50,28 @@ const messageType = ["createUserMessage", "updateUserMessage"];
 ```typescript
 const SCENARIO_KEY = Symbol("parse");
 ```
-
-- Don't suffix type alias with the Type word
-
+- Don't suffix type alias with the **Type** word ;
 ```typescript
 // don't
-type FeatureNodeType = {
+type MessageHandlerType = {
   // ...
 };
 
 // do
-type FeatureNode = {
+type MessageHandler = {
   // ...
 };
 ```
 
-- Don't suffix type alias with the Type word
-
+- Don't prefix interfaces with the **I** character :
 ```typescript
 // don't
-type FeatureNodeType = {
+interface IMessageHandler {
   // ...
-};
+}
 
 // do
-type FeatureNode = {
+interface MessageHandler {
   // ...
-};
+}
 ```
