@@ -85,8 +85,7 @@ const handlerRegistry: Map<string, TMessageHandler> = new Map();
 
 #### <a id="typescript-code-conventions"></a> Code conventions
 
-- To avoid scope issues, don't use the **function** keyword, use arrow function
-  instead.
+- To avoid scope issues, don't use the **function** keyword, use arrow function instead :
 
 ```typescript
 // don't
