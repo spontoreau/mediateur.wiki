@@ -1,5 +1,3 @@
-# Contribution guidelines
-
 Welcome to the **mediateur** repository 🖖
 
 First of all, thank you for spending some time to improve the project 🙏! 
