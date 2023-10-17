@@ -1,4 +1,4 @@
-# Contributing
+# Contribution guidelines
 
 Welcome to the **mediateur** repository 🖖
 
